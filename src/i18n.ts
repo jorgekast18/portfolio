@@ -41,7 +41,7 @@ export const ui = {
             pageTitle: "About", kicker: "About", hi: "Hi, I'm Jorge.",
             description: "About Jorge Castaño: Senior Software Engineer and AI Engineer from Cali, Colombia, with 10+ years in fintech, mobile banking and enterprise software.",
             p1: "I'm a Senior Software Engineer and AI Engineer from Cali, Colombia. For more than 10 years I've built fintech, mobile banking and enterprise products — from geolocation tools used by over a million people every month to a blockchain wallet I co-founded as CTO.",
-            p2: "Today I focus on AI engineering: designing agents, RAG pipelines and the production software around them. I'm the founder of Veqya, an AI agent platform for small businesses, and I'm pursuing an M.Sc. in Computer Engineering at Universidad de Granada.",
+            p2: "Today I focus on AI engineering: designing agents, RAG pipelines and the production software around them. I'm pursuing an M.Sc. in Computer Engineering at Universidad de Granada.",
             whatIDo: "What I do", howIWork: "How I work", ctaTitle: "Let's work together", viewExperience: "View my experience",
             focus: [
                 { title: "AI engineering", text: "LLM agents, multi-agent orchestration, tool calling and RAG — taken to production with evaluation, guardrails and clear AI usage policies." },
@@ -98,7 +98,7 @@ export const ui = {
             pageTitle: "Sobre mí", kicker: "Sobre mí", hi: "Hola, soy Jorge.",
             description: "Sobre Jorge Castaño: Senior Software Engineer y AI Engineer de Cali, Colombia, con más de 10 años en fintech, banca móvil y software empresarial.",
             p1: "Soy Senior Software Engineer y AI Engineer, de Cali, Colombia. Durante más de 10 años he construido productos de fintech, banca móvil y software empresarial: desde herramientas de geolocalización que usan más de un millón de personas al mes hasta una billetera blockchain que cofundé como CTO.",
-            p2: "Hoy me enfoco en ingeniería de IA: diseñar agentes, pipelines RAG y el software de producción que los rodea. Soy fundador de Veqya, una plataforma de agentes de IA para pequeños negocios, y curso el Máster en Ingeniería Informática en la Universidad de Granada.",
+            p2: "Hoy me enfoco en ingeniería de IA: diseñar agentes, pipelines RAG y el software de producción que los rodea. Curso el Máster en Ingeniería Informática en la Universidad de Granada.",
             whatIDo: "Qué hago", howIWork: "Cómo trabajo", ctaTitle: "Trabajemos juntos", viewExperience: "Ver mi experiencia",
             focus: [
                 { title: "Ingeniería de IA", text: "Agentes con LLMs, orquestación multiagente, tool calling y RAG, llevados a producción con evaluación, guardrails y políticas claras de uso de IA." },

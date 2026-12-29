@@ -35,16 +35,16 @@ export const projects: Project[] = [
         id: "veqya",
         title: "Veqya",
         category: "ai",
-        role: "Founder & AI Engineer",
-        period: "Jan 2026 – Present · Pre-launch",
-        description: "AI agent platform that runs appointments, schedules and sales for small businesses: medical and dental clinics, beauty salons, nail spas and sports-court bookings. I designed the multi-agent orchestration — the agent harness, tool calling against calendars and booking flows, AI usage policies, guardrails and customer segmentation.",
+        role: "Academic project · AI Engineer",
+        period: "2026 · Academic project (simulated launch)",
+        description: "AI agent platform that runs appointments, schedules and sales for small businesses: medical and dental clinics, beauty salons, nail spas and sports-court bookings. Built as university coursework, following the full product process as if for a real launch; Veqya is not a real company. I designed the multi-agent orchestration — the agent harness, tool calling against calendars and booking flows, AI usage policies, guardrails and customer segmentation.",
         tech: ["Python", "LLMs", "AI Agents", "Tool Calling", "NestJS", "Next.js", "n8n", "PostgreSQL"],
         image: "veqya.png",
         imageClass: "object-contain",
         metrics: [
             { value: "Agents", label: "Multi-agent orchestration" },
             { value: "5", label: "Business verticals" },
-            { value: "2026", label: "Launching" }
+            { value: "Simulated", label: "Launch exercise (coursework)" }
         ],
         caseStudy: {
             context: "Small businesses such as clinics, beauty salons and sports venues lose bookings and sales when nobody answers messages in time, and most still manage their agenda by hand.",
@@ -56,14 +56,14 @@ export const projects: Project[] = [
             ],
             results: [
                 "One platform adapted to 5 business verticals: medical and dental clinics, beauty salons, nail spas and sports-court bookings.",
-                "Pre-launch in 2026.",
+                "Simulated launch as part of the coursework; the product was never released publicly and Veqya does not exist as a company.",
             ],
         },
         es: {
-            role: "Fundador y AI Engineer",
-            period: "Ene 2026 – Hoy · Por lanzar",
-            description: "Plataforma de agentes de IA que gestiona citas, agendas y ventas de pequeños negocios: consultorios médicos y odontológicos, salones de belleza, spas de uñas y reserva de canchas. Diseñé la orquestación multiagente: el harness de agentes, el tool calling contra calendarios y flujos de reserva, las políticas de uso de IA, los guardrails y la segmentación de clientes.",
-            metricLabels: ["Orquestación multiagente", "Verticales de negocio", "Lanzamiento"],
+            role: "Proyecto académico · AI Engineer",
+            period: "2026 · Proyecto académico (lanzamiento simulado)",
+            description: "Plataforma de agentes de IA que gestiona citas, agendas y ventas de pequeños negocios: consultorios médicos y odontológicos, salones de belleza, spas de uñas y reserva de canchas. Desarrollada como proyecto de una materia universitaria, siguiendo el proceso completo de producto como si fuera a lanzarse; Veqya no es una empresa real. Diseñé la orquestación multiagente: el harness de agentes, el tool calling contra calendarios y flujos de reserva, las políticas de uso de IA, los guardrails y la segmentación de clientes.",
+            metricLabels: ["Orquestación multiagente", "Verticales de negocio", "Ejercicio de lanzamiento (materia)"],
             caseStudy: {
                 context: "Los pequeños negocios, como consultorios, salones de belleza y canchas, pierden reservas y ventas cuando nadie responde a tiempo, y la mayoría todavía maneja su agenda a mano.",
                 contribution: [
@@ -74,7 +74,7 @@ export const projects: Project[] = [
                 ],
                 results: [
                     "Una sola plataforma adaptada a 5 verticales: consultorios médicos y odontológicos, salones de belleza, spas de uñas y reserva de canchas.",
-                    "Lanzamiento previsto en 2026.",
+                    "Lanzamiento simulado como parte de la materia; el producto nunca se publicó y Veqya no existe como empresa.",
                 ],
             },
         },

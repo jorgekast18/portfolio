@@ -12,16 +12,6 @@ export interface Job {
 
 export const jobs: Job[] = [
     {
-        title: { en: "Founder & AI Engineer", es: "Fundador y AI Engineer" },
-        company: { en: "Veqya", es: "Veqya" },
-        date: { en: "Jan 2026 – Present", es: "Ene 2026 – Hoy" },
-        tags: ["Python", "LLMs", "AI Agents", "NestJS", "Next.js", "n8n", "PostgreSQL"],
-        bullets: [
-            { en: "Building an AI agent platform that runs appointments, schedules and sales for small businesses (clinics, salons, sports venues).", es: "Construyo una plataforma de agentes de IA que gestiona citas, agendas y ventas de pequeños negocios (consultorios, salones de belleza, canchas)." },
-            { en: "Designed the multi-agent orchestration: agent harness, tool calling, AI usage policies, guardrails and customer segmentation.", es: "Diseñé la orquestación multiagente: harness de agentes, tool calling, políticas de uso de IA, guardrails y segmentación de clientes." },
-        ],
-    },
-    {
         title: { en: "Tech Lead & Senior Software Engineer", es: "Tech Lead y Senior Software Engineer" },
         company: { en: "Amaris Consulting", es: "Amaris Consulting" },
         date: { en: "Sep 2024 – Present", es: "Sep 2024 – Hoy" },
